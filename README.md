@@ -11,4 +11,4 @@ My Claude Code plugin marketplace.
 
 ## Plugins
 
-- **hello-plugin**: adds `/hello-plugin:hello [name]`
+- **hello-plugin** (v2.0.0): adds `/hello-plugin:hello [name]` and `/hello-plugin:tip`

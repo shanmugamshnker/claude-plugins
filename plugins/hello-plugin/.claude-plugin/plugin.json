@@ -1,6 +1,6 @@
 {
   "name": "hello-plugin",
-  "version": "1.0.0",
-  "description": "A simple first plugin with a /hello command",
+  "version": "2.0.0",
+  "description": "Greets you, suggests a next step, and shares Claude Code tips",
   "author": { "name": "shanmugamshnker" }
 }
