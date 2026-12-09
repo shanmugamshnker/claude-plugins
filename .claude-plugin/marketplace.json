@@ -1,0 +1,12 @@
+{
+  "name": "shan-plugins",
+  "description": "My personal Claude Code plugins",
+  "owner": { "name": "shanmugamshnker" },
+  "plugins": [
+    {
+      "name": "hello-plugin",
+      "source": "./plugins/hello-plugin",
+      "description": "A simple first plugin with a /hello command"
+    }
+  ]
+}
